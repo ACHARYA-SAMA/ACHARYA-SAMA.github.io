@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/3ey9o0oo40d3h.css","style"]
+:HL["/_next/static/chunks/2nz0c_g-pa7sw.css","style"]
+:HL["/_next/static/chunks/0l7yfm1ulic_2.css","style"]
+:HL["/_next/static/chunks/3m9tpdyyd1_a-.css","style"]
+:HL["/fonts/anybody.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/archivo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"portfolio","param":null,"prefetchHints":4192,"slots":{"children":{"name":"work","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"scyte","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"-2tkXCwqYG_7UXkomKNLM"}
